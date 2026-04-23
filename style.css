@@ -1,0 +1,382 @@
+
+body{
+    background-color: black;
+}
+.nav{
+    background-color: black;
+    height: 100px;
+    width: 1601px;
+    margin-top: 20px;
+    border-radius: 10px;
+   
+}
+.navpic:hover{
+    color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(8, 0, 255);
+    box-shadow: 3px 3px 3px rgb(113, 113, 113);
+    border-radius: 20px;
+}
+.navpic{
+    height: 80px;
+    margin-left: 100px;
+    padding-top: 10px;
+}
+.klink{
+  
+  padding-left: 500px;
+  margin-top: -60px;
+
+}
+a:hover{
+    color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+}
+
+a{
+    color: aliceblue;
+    text-decoration: none;
+    margin-left: 30px;
+    padding-left: 57px;
+    font-size: larger;
+
+}
+.Franchise:hover{
+    color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(8, 0, 255);
+    box-shadow: 3px 3px 3px rgb(113, 113, 113);
+}
+.Franchise{
+    background-color: rgb(0, 255, 255);
+    color: rgb(0, 0, 0);
+    height: 30px;
+    width: 114px;
+    padding-left: 9px;
+    margin-left: 1100px;
+    margin-top: -30px;
+    border-radius: 10px;
+    padding-top: 7px;
+    
+}
+
+.order:hover{
+    color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(8, 0, 255);
+    box-shadow: 3px 3px 3px rgb(113, 113, 113);
+}
+.order{
+     background-color: rgb(0, 255, 255);
+    color: rgb(0, 0, 0);
+    height: 30px;
+    width: 114px;
+    padding-left: 9px;
+    margin-left: 1300px;
+    margin-top: -59px;
+    border-radius: 10px;
+    padding-top: 12px;
+
+}
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+
+.backimage{
+    width: 1200px ;
+}
+
+.main{
+   
+   
+    height: 1500px;
+    width: 1601px;
+}
+.To{
+    margin-left: 605px;
+    font-size: larger;
+    padding-top: 50px;
+    
+     color: rgb(255, 255, 255);
+}
+.salt{
+      margin-left: 716px;
+      margin-top: -52px;
+       color: rgb(255, 255, 255);
+}
+.Brands{
+    text-align: center;
+    color: aliceblue;
+}
+.click{
+    color: aliceblue;
+    text-align: center;
+    font-size: large;
+}
+.snd{
+    background-color: aliceblue;
+    margin-left: 200px;
+}
+
+
+
+
+.express{
+    background-color: aliceblue;
+    margin-left: 30px;
+}
+.village{
+    background-color: aliceblue;
+    margin-left: 30px;
+
+}
+.resturentsign{
+    background-color: aliceblue;
+    margin-left: 30px;
+
+}
+
+
+
+.order1:hover{
+       color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(65, 65, 65);
+    border-radius: 20px;
+}
+.order1{
+    background-color: aqua;
+    height: 39px;
+    width: 131px;
+    margin-left: 200px;
+    padding-left: 10px;
+    padding-top: 5px;
+    border-radius: 10px;
+
+}
+
+
+
+.order2:hover{
+       color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(65, 65, 65);
+    border-radius: 20px;
+}
+.order2{
+     background-color: aqua;
+    height: 39px;
+    width: 131px;
+    margin-left: 490px;
+    padding-left: 10px;
+    padding-top: 5px;
+    border-radius: 10px;
+    margin-top: -65px;
+}
+
+
+
+.reserve:hover{
+       color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(65, 65, 65);
+    border-radius: 20px;
+}
+.reserve{
+      background-color: aqua;
+    height: 39px;
+    width: 141px;
+    margin-left: 785px;
+    padding-left: 10px;
+    padding-top: 5px;
+    border-radius: 10px;
+    margin-top: -65px;
+}
+
+
+
+.order4:hover{
+      color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(65, 65, 65);
+    border-radius: 20px;
+
+}
+.order4{
+       background-color: aqua;
+    height: 39px;
+    width: 141px;
+    margin-left: 1080px;
+    padding-left: 10px;
+    padding-top: 5px;
+    border-radius: 10px;
+    margin-top: -65px;
+}
+
+
+
+
+
+
+.saltpp{
+    background-color: rgb(17, 16, 16);
+    color: aliceblue;
+    height: 900px;
+    width: 1601px;
+}
+
+
+.Pepper{
+    color: aliceblue;
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 30px;
+}
+.RestaurantFranchises{
+      color: aliceblue;
+    text-align: center;
+    margin-top: -10px;
+    padding-top: 0px;
+
+}
+.pp{
+     color: aliceblue;
+     text-align: center;
+     font-size: large;
+     
+}
+
+.faislabad{
+    margin-top: 70px;
+    margin-left: 100px;
+}
+
+.faisalabadp{
+     color: rgb(255, 0, 0);
+     padding-left: 684px;
+     margin-top: -305px;
+     letter-spacing: 5px;
+}
+
+.salt2{
+      color: aliceblue;
+      padding-left: 674px;
+      margin-top: -3;
+
+}
+
+.rest{
+       color: aliceblue;
+      padding-left: 880px;
+      font-size: large;
+      font-weight: bold;
+      margin-top: -47px;
+
+}
+
+.locationp{
+     color: aliceblue;
+      padding-left: 674px;
+      font-size: large;
+
+}
+
+.phone{
+    color: aliceblue;
+     color: aliceblue;
+      padding-left: 674px;
+}
+
+
+.Direction:hover{
+  color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(65, 65, 65);
+    border-radius: 20px;
+}
+
+.Direction{
+    color: rgb(0, 0, 0);
+    background-color: aqua;
+    height: 33px;
+    width: 130px;
+    margin-left: 676px;
+    padding-left: 12px;
+    padding-top: 11px;
+    border-radius: 10px;
+    margin-top: 44px;
+}
+
+
+
+
+
+.Bahawalpur{
+    padding-left: 700px;
+}
+
+.Bahawalpur1{
+    margin-left: 100px;
+    margin-top: -216px;
+    color: rgb(255, 0, 0);
+    letter-spacing: 5px;
+     
+}
+
+.salt3{
+      margin-left: 100px;
+       margin-top: 13px;
+       font-weight: bold;
+     
+
+}
+
+.rest2{
+    font-weight: bold;
+    margin-left: 305px;
+    margin-top: -46px;
+       
+
+}
+
+.location1{
+    margin-left: 100px;
+    margin-top: 0px;
+  
+
+}
+
+.phone1{
+    margin-left: 100px;
+   margin-top: -7px;
+}
+
+.Direction1:hover{
+  color: rgb(255, 0, 0);
+    transition: 0.5s;
+    transform: scale(1.1);
+    background-color: rgb(65, 65, 65);
+    border-radius: 20px;
+}
+
+.Direction1{
+     color: rgb(0, 0, 0);
+    background-color: aqua;
+    height: 33px;
+    width: 130px;
+      padding-left: 12px;
+    padding-top: 11px;
+    border-radius: 10px;
+    margin-top: 44px;
+    margin-left: 100px;
+    margin-top: 30px;
+    
+}
+
